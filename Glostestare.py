@@ -1,4 +1,4 @@
-import random
+import random, sys
 
 class word:
 	def __init__(self, w:str, w2:str):
@@ -117,7 +117,7 @@ wordsWeek47 = [
 	{ "English" : ["estate"], "Swedish" : ["gods", "(lant)egendom"]},
 ]
 
-words = [
+wordsWeek48 = [
 	{ "English" : ["alter"], "Swedish" : ["ändra"]},
 	{ "English" : ["gene-editing"], "Swedish" : ["redigering av gener", "förbättring av gener"]},
 	{ "English" : ["the mainstream"], "Swedish" : ["det normala", "det accepterade"]},
@@ -143,7 +143,20 @@ words = [
 	{ "English" : ["monitor"], "Swedish" : ["övervaka", "kontrollera"]},
 	{ "English" : ["crackdown on"], "Swedish" : ["hårdare kontroll av", "tillslag mot"]},
 ]
-
+words = {
+	{ "English" : ["facility"], "Swedish" : ["establishment"]},
+	{ "English" : ["summit"], "Swedish" : ["top meeting"]},
+	{ "English" : ["negotiate"], "Swedish" : ["discuss", "bargain"]},
+	{ "English" : ["tortoise"], "Swedish" : ["turtle"]},
+	{ "English" : ["conservation"], "Swedish" : ["preservation", "protection"]},
+	{ "English" : ["remote"], "Swedish" : ["isolated"]},
+	{ "English" : ["crochet"], "Swedish" : ["needle work"]},
+	{ "English" : ["shawl"], "Swedish" : ["scraf"]},
+	{ "English" : ["initiative"], "Swedish" : ["action"]},
+	{ "English" : ["orphanage"], "Swedish" : ["a children's home"]},
+	{ "English" : ["scrunchy"], "Swedish" : ["hair tie", "hair band", "hair elastic"]},
+	{ "English" : ["exploits"], "Swedish" : ["harness"]},
+}
 
 sw = []
 weirdWords = []
@@ -248,3 +261,5 @@ while len(words) > 0:
 			words.pop(i)
 		else:
 			print("Incorrect : "+ words[i].swedish)
+input("You're finaly done. Press enter to close!")
+sys.exit()
