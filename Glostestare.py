@@ -143,7 +143,7 @@ wordsWeek48 = [
 	{ "English" : ["monitor"], "Swedish" : ["övervaka", "kontrollera"]},
 	{ "English" : ["crackdown on"], "Swedish" : ["hårdare kontroll av", "tillslag mot"]},
 ]
-words = {
+words = [
 	{ "English" : ["facility"], "Swedish" : ["establishment"]},
 	{ "English" : ["summit"], "Swedish" : ["top meeting"]},
 	{ "English" : ["negotiate"], "Swedish" : ["discuss", "bargain"]},
@@ -156,7 +156,7 @@ words = {
 	{ "English" : ["orphanage"], "Swedish" : ["a children's home"]},
 	{ "English" : ["scrunchy"], "Swedish" : ["hair tie", "hair band", "hair elastic"]},
 	{ "English" : ["exploits"], "Swedish" : ["harness"]},
-}
+]
 
 sw = []
 weirdWords = []
