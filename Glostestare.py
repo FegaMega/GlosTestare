@@ -143,19 +143,54 @@ wordsWeek48 = [
 	{ "English" : ["monitor"], "Swedish" : ["övervaka", "kontrollera"]},
 	{ "English" : ["crackdown on"], "Swedish" : ["hårdare kontroll av", "tillslag mot"]},
 ]
+wordsWeek49 = [
+	{ "English" : ["establishment"], "Swedish" : ["facility"]},
+	{ "English" : ["top meeting"], "Swedish" : ["summit"]},
+	{ "English" : ["discuss", "bargain"], "Swedish" : ["negotiate"]},
+	{ "English" : ["turtle"], "Swedish" : ["tortoise"]},
+	{ "English" : ["preservation", "protection"], "Swedish" : ["conservation"]},
+	{ "English" : ["isolated"], "Swedish" : ["remote"]},
+	{ "English" : ["needle work"], "Swedish" : ["crochet"]},
+	{ "English" : ["scraf"], "Swedish" : ["shawl"]},
+	{ "English" : ["action"], "Swedish" : ["initiative"]},
+	{ "English" : ["a children's home"], "Swedish" : ["orphanage"]},
+	{ "English" : ["hair tie", "hair band", "hair elastic"], "Swedish" : ["scrunchy"]},
+	{ "English" : ["harness"], "Swedish" : ["exploits"]},
+]
+
 words = [
-	{ "English" : ["facility"], "Swedish" : ["establishment"]},
-	{ "English" : ["summit"], "Swedish" : ["top meeting"]},
-	{ "English" : ["negotiate"], "Swedish" : ["discuss", "bargain"]},
-	{ "English" : ["tortoise"], "Swedish" : ["turtle"]},
-	{ "English" : ["conservation"], "Swedish" : ["preservation", "protection"]},
-	{ "English" : ["remote"], "Swedish" : ["isolated"]},
-	{ "English" : ["crochet"], "Swedish" : ["needle work"]},
-	{ "English" : ["shawl"], "Swedish" : ["scraf"]},
-	{ "English" : ["initiative"], "Swedish" : ["action"]},
-	{ "English" : ["orphanage"], "Swedish" : ["a children's home"]},
-	{ "English" : ["scrunchy"], "Swedish" : ["hair tie", "hair band", "hair elastic"]},
-	{ "English" : ["exploits"], "Swedish" : ["harness"]},
+	{"English" : ["zip"], "Swedish" : ["stängas(öppnas) med blixtlås"]},
+	{"English" : ["grace"], "Swedish" : ["behag", "elegans"]},
+	{"English" : ["awkward"], "Swedish" : ["klumpig", "avig"]},
+	{"English" : ["alert"], "Swedish" : ["väcka till insikt om", "larma"]},
+	{"English" : ["presence"], "Swedish" : ["hållning", "personlig framtoning"]},
+	{"English" : ["shrug"], "Swedish" : ["skaka på axlarna"]},
+	{"English" : ["sob"], "Swedish" : ["snyfta"]},
+	{"English" : ["ease into"], "Swedish" : ["sakta sätta sig i"]},
+	{"English" : ["tender"], "Swedish" : ["öm"]},
+	{"English" : ["trail"], "Swedish" : ["stig"]},
+	{"English" : ["trade route"], "Swedish" : ["handelsväg"]},
+	{"English" : ["tune"], "Swedish" : ["ställa in(radiostation, tvkanal)"]},
+	{"English" : ["tide"], "Swedish" : ["tidvatten", "ebb", "flod"]},
+	{"English" : ["scholarship"], "Swedish" : ["stipendium"]},
+	{"English" : ["attempt"], "Swedish" : ["försöka"]},
+	{"English" : ["track"], "Swedish" : ["spåra", "följa"]},
+	{"English" : ["election"], "Swedish" : ["val"]},
+	{"English" : ["research"], "Swedish" : ["forskning"]},
+	{"English" : ["obedient"], "Swedish" : ["lydig"]},
+	{"English" : ["provoke"], "Swedish" : ["provocera", "reta upp"]},
+	{"English" : ["cartoon"], "Swedish" : ["tecknad serie eller film"]},
+	{"English" : ["deficiency"], "Swedish" : ["brist"]},
+	{"English" : ["counselling"], "Swedish" : ["rådgiving", "studievägledning"]},
+	{"English" : ["emergency"], "Swedish" : ["akuten", "nödsituation"]},
+	{"English" : ["spine"], "Swedish" : ["ryggrad"]},
+	{"English" : ["adjustment"], "Swedish" : ["justering"]},
+	{"English" : ["breeze"], "Swedish" : ["bris", "lätt match"]},
+	{"English" : ["drill"], "Swedish" : ["borra"]},
+	{"English" : ["embrace"], "Swedish" : ["överblicka", "omfatta"]},
+	{"English" : ["deterioration"], "Swedish" : ["försämring"]},
+	{"English" : ["fabric"], "Swedish" : ["väv", "tyg", "struktur"]},
+	{"English" : ["prohibit"], "Swedish" : ["förbjuda"]},
 ]
 
 sw = []
@@ -179,7 +214,7 @@ print("You have", len(words), "words to be tortured by")
 # Ask for the translation of the question word, 
 # returns the users answer in lowercase and without ending spaces 
 def askForTranslation(question:str) -> str:
-	answer = input(question).rstrip().lower()
+	answer = input(question).strip().lower()
 	return answer
 
 def findNonCorrectAnswers(correctAnswerWords, incorrectAnswerWords) -> list:
